@@ -1,0 +1,723 @@
+figure,quantity,index,stream_position,published,generated,diff
+9(a),x: Visual Behavior Time (seconds),1,1265,3.6246,3.62459280818746,7.19e-06
+9(a),x: Visual Behavior Time (seconds),2,1266,7.8812,7.881134283985473,6.57e-05
+9(a),x: Visual Behavior Time (seconds),3,1267,7.8029,7.802958208441097,-5.82e-05
+9(a),x: Visual Behavior Time (seconds),4,1268,6.6849,6.685122142535449,-2.22e-04
+9(a),x: Visual Behavior Time (seconds),5,1269,1.335,1.3350385966131229,-3.86e-05
+9(a),x: Visual Behavior Time (seconds),6,1270,0.2155,0.21555887203496993,-5.89e-05
+9(a),x: Visual Behavior Time (seconds),7,1271,5.5985,5.598407058725097,9.29e-05
+9(a),x: Visual Behavior Time (seconds),8,1272,3.0082,3.008190180694891,9.82e-06
+9(a),x: Visual Behavior Time (seconds),9,1273,9.3941,9.394097138734583,2.86e-06
+9(a),x: Visual Behavior Time (seconds),10,1274,9.809,9.80903636046859,-3.64e-05
+9(a),x: Visual Behavior Time (seconds),11,1275,2.8662,2.8662038889425934,-3.89e-06
+9(a),x: Visual Behavior Time (seconds),12,1276,8.0082,8.008202869515346,-2.87e-06
+9(a),x: Visual Behavior Time (seconds),13,1277,8.9611,8.961113514326037,-1.35e-05
+9(a),x: Visual Behavior Time (seconds),14,1278,5.9754,5.975265768178296,1.34e-04
+9(a),x: Visual Behavior Time (seconds),15,1279,8.8401,8.840167357238197,-6.74e-05
+9(a),x: Visual Behavior Time (seconds),16,1280,9.4374,9.437315411957915,8.46e-05
+9(a),x: Visual Behavior Time (seconds),17,1281,5.4917,5.491580874199027,1.19e-04
+9(a),x: Visual Behavior Time (seconds),18,1282,7.2839,7.283868245943567,3.18e-05
+9(a),x: Visual Behavior Time (seconds),19,1283,5.7676,5.767582978580098,1.70e-05
+9(a),x: Visual Behavior Time (seconds),20,1284,0.2585,0.25857471083139627,-7.47e-05
+9(a),x: Visual Behavior Time (seconds),21,1285,4.4654,4.465309782848143,9.02e-05
+9(a),x: Visual Behavior Time (seconds),22,1286,6.4629,6.463019573506555,-1.20e-04
+9(a),x: Visual Behavior Time (seconds),23,1287,5.212,5.212029526724182,-2.95e-05
+9(a),x: Visual Behavior Time (seconds),24,1288,3.723,3.7231266077951206,-1.27e-04
+9(a),x: Visual Behavior Time (seconds),25,1289,9.3714,9.371346663415622,5.33e-05
+9(a),x: Visual Behavior Time (seconds),26,1290,8.2955,8.295328245265148,1.72e-04
+9(a),x: Visual Behavior Time (seconds),27,1291,8.4908,8.490854799544552,-5.48e-05
+9(a),x: Visual Behavior Time (seconds),28,1292,3.7253,3.725342398995395,-4.24e-05
+9(a),x: Visual Behavior Time (seconds),29,1293,5.9318,5.931845752184904,-4.58e-05
+9(a),x: Visual Behavior Time (seconds),30,1294,8.7253,8.725525646475585,-2.26e-04
+9(a),x: Visual Behavior Time (seconds),31,1295,9.335,9.335016085071054,-1.61e-05
+9(a),x: Visual Behavior Time (seconds),32,1296,6.6845,6.684642743613756,-1.43e-04
+9(a),x: Visual Behavior Time (seconds),33,1297,2.0679,2.06776457935105,1.35e-04
+9(a),x: Visual Behavior Time (seconds),34,1298,6.5386,6.538505920625881,9.41e-05
+9(a),x: Visual Behavior Time (seconds),35,1299,0.7205,0.7205155122064988,-1.55e-05
+9(a),x: Visual Behavior Time (seconds),36,1300,4.0671,4.067269150893638,-1.69e-04
+9(a),x: Visual Behavior Time (seconds),37,1301,6.6694,6.669315332074986,8.47e-05
+9(a),x: Visual Behavior Time (seconds),38,1302,9.3373,9.337256595459296,4.34e-05
+9(a),x: Visual Behavior Time (seconds),39,1303,8.1095,8.109500322382651,-3.22e-07
+9(a),x: Visual Behavior Time (seconds),40,1304,4.8456,4.845482718349904,1.17e-04
+9(a),x: Visual Behavior Time (seconds),41,1305,7.5674,7.567492100655122,-9.21e-05
+9(a),x: Visual Behavior Time (seconds),42,1306,4.1705,4.17047453742767,2.55e-05
+9(a),x: Visual Behavior Time (seconds),43,1307,9.718,9.71785992989294,1.40e-04
+9(a),x: Visual Behavior Time (seconds),44,1308,9.8799,9.87974701230832,1.53e-04
+9(a),x: Visual Behavior Time (seconds),45,1309,8.6416,8.641475290312027,1.25e-04
+9(a),x: Visual Behavior Time (seconds),46,1310,3.8887,3.888837759124285,-1.38e-04
+9(a),x: Visual Behavior Time (seconds),47,1311,4.5474,4.547418280391118,-1.83e-05
+9(a),x: Visual Behavior Time (seconds),48,1312,2.4669,2.4668719763807925,2.80e-05
+9(a),x: Visual Behavior Time (seconds),49,1313,7.8441,7.844230930241771,-1.31e-04
+9(a),x: Visual Behavior Time (seconds),50,1314,8.8284,8.828376055830525,2.39e-05
+9(a),x: Visual Behavior Time (seconds),51,1315,9.1371,9.13711681293018,-1.68e-05
+9(a),x: Visual Behavior Time (seconds),52,1316,5.5829,5.58284923622275,5.08e-05
+9(a),x: Visual Behavior Time (seconds),53,1317,5.9888,5.988681027462054,1.19e-04
+9(a),x: Visual Behavior Time (seconds),54,1318,1.4887,1.4887672033754906,-6.72e-05
+9(a),x: Visual Behavior Time (seconds),55,1319,8.997,8.997134845357385,-1.35e-04
+9(a),x: Visual Behavior Time (seconds),56,1320,4.5041,4.503935806521156,1.64e-04
+9(a),x: Visual Behavior Time (seconds),57,1321,2.0565,2.0567233946396346,-2.23e-04
+9(a),x: Visual Behavior Time (seconds),58,1322,8.9966,8.996509905090807,9.01e-05
+9(a),x: Visual Behavior Time (seconds),59,1323,7.6258,7.6258553937322695,-5.54e-05
+9(a),x: Visual Behavior Time (seconds),60,1324,8.825,8.82486307400298,1.37e-04
+9(a),x: Visual Behavior Time (seconds),61,1325,2.8494,2.849502180248212,-1.02e-04
+9(a),x: Visual Behavior Time (seconds),62,1326,6.7323,6.732259864522577,4.01e-05
+9(a),x: Visual Behavior Time (seconds),63,1327,6.6429,6.642799044180507,1.01e-04
+9(a),x: Visual Behavior Time (seconds),64,1328,1.2279,1.2281499389952588,-2.50e-04
+9(a),x: Visual Behavior Time (seconds),65,1329,4.0732,4.0731842305681285,1.58e-05
+9(a),x: Visual Behavior Time (seconds),66,1330,2.7529,2.7528695131569005,3.05e-05
+9(a),x: Visual Behavior Time (seconds),67,1331,7.1665,7.166697406391417,-1.97e-04
+9(a),x: Visual Behavior Time (seconds),68,1332,2.8338,2.833843816289363,-4.38e-05
+9(a),x: Visual Behavior Time (seconds),69,1333,8.9621,8.961988568494954,1.11e-04
+9(a),x: Visual Behavior Time (seconds),70,1334,8.2656,8.265788923135602,-1.89e-04
+9(a),x: Visual Behavior Time (seconds),71,1335,3.9001,3.900265128139977,-1.65e-04
+9(a),x: Visual Behavior Time (seconds),72,1336,4.9789,4.979029429641866,-1.29e-04
+9(a),x: Visual Behavior Time (seconds),73,1337,6.948,6.948051926724938,-5.19e-05
+9(a),x: Visual Behavior Time (seconds),74,1338,8.3438,8.343690010999378,1.10e-04
+9(a),x: Visual Behavior Time (seconds),75,1339,6.0961,6.096296896757324,-1.97e-04
+9(a),x: Visual Behavior Time (seconds),76,1340,5.7474,5.74737160856408,2.84e-05
+9(a),x: Visual Behavior Time (seconds),77,1341,3.2603,3.260421709227913,-1.22e-04
+9(a),x: Visual Behavior Time (seconds),78,1342,4.5642,4.56424600851747,-4.60e-05
+9(a),x: Visual Behavior Time (seconds),79,1343,7.1379,7.137955832331345,-5.58e-05
+9(a),x: Visual Behavior Time (seconds),80,1344,8.8439,8.84405045275995,-1.50e-04
+9(a),x: Visual Behavior Time (seconds),81,1345,7.2086,7.208556708169315,4.33e-05
+9(a),x: Visual Behavior Time (seconds),82,1346,0.1861,0.18612774726386117,-2.77e-05
+9(a),x: Visual Behavior Time (seconds),83,1347,6.7476,6.747764671282858,-1.65e-04
+9(a),x: Visual Behavior Time (seconds),84,1348,4.385,4.3850882423651285,-8.82e-05
+9(a),x: Visual Behavior Time (seconds),85,1349,4.3783,4.3782017916627005,9.82e-05
+9(a),x: Visual Behavior Time (seconds),86,1350,1.1703,1.170368195056578,-6.82e-05
+9(a),x: Visual Behavior Time (seconds),87,1351,8.147,8.146816895185822,1.83e-04
+9(a),x: Visual Behavior Time (seconds),88,1352,3.2486,3.2485543863050905,4.56e-05
+9(a),x: Visual Behavior Time (seconds),89,1353,2.4624,2.462281142346414,1.19e-04
+9(a),x: Visual Behavior Time (seconds),90,1354,3.4271,3.427132211232795,-3.22e-05
+9(a),x: Visual Behavior Time (seconds),91,1355,3.7571,3.756921400095883,1.79e-04
+9(a),x: Visual Behavior Time (seconds),92,1356,5.4656,5.465537930829589,6.21e-05
+9(a),x: Visual Behavior Time (seconds),93,1357,5.6191,5.619201542659767,-1.02e-04
+9(a),x: Visual Behavior Time (seconds),94,1358,3.9581,3.9582222862400096,-1.22e-04
+9(a),x: Visual Behavior Time (seconds),95,1359,3.9813,3.9813087953133586,-8.80e-06
+9(a),x: Visual Behavior Time (seconds),96,1360,5.1535,5.153672192115724,-1.72e-04
+9(a),x: Visual Behavior Time (seconds),97,1361,6.5752,6.5753054209591095,-1.05e-04
+9(a),x: Visual Behavior Time (seconds),98,1362,9.5091,9.509151982649591,-5.20e-05
+9(a),x: Visual Behavior Time (seconds),99,1363,7.2233,7.22348514327498,-1.85e-04
+9(a),x: Visual Behavior Time (seconds),100,1364,4.0006,4.000797453623376,-1.97e-04
+9(a),y: Quality Perception Score,1,1465,35.8926,35.893633413605784,-1.03e-03
+9(a),y: Quality Perception Score,2,1465,29.9767,29.97674417367255,-4.42e-05
+9(a),y: Quality Perception Score,3,1465,25.4318,25.43183595643237,-3.60e-05
+9(a),y: Quality Perception Score,4,1465,20.6771,20.67726778544528,-1.68e-04
+9(a),y: Quality Perception Score,5,1465,5.0266,5.027299013810451,-6.99e-04
+9(a),y: Quality Perception Score,6,1465,9.1807,9.180618559243035,8.14e-05
+9(a),y: Quality Perception Score,7,1465,25.2337,25.23353936334238,1.61e-04
+9(a),y: Quality Perception Score,8,1465,11.6156,11.616211762356826,-6.12e-04
+9(a),y: Quality Perception Score,9,1465,39.7813,39.78032610826393,9.74e-04
+9(a),y: Quality Perception Score,10,1465,33.5159,33.51670392712914,-8.04e-04
+9(a),y: Quality Perception Score,11,1465,12.7418,12.741471286602597,3.29e-04
+9(a),y: Quality Perception Score,12,1465,38.4764,38.47723480400126,-8.35e-04
+9(a),y: Quality Perception Score,13,1465,49.9327,49.931664230170334,1.04e-03
+9(a),y: Quality Perception Score,14,1465,42.958,42.957106740492556,8.93e-04
+9(a),y: Quality Perception Score,15,1465,40.5502,40.550291009868076,-9.10e-05
+9(a),y: Quality Perception Score,16,1465,57.0667,57.06653068579216,1.69e-04
+9(a),y: Quality Perception Score,17,1465,31.6932,31.693221427479493,-2.14e-05
+9(a),y: Quality Perception Score,18,1465,34.6318,34.63105697982438,7.43e-04
+9(a),y: Quality Perception Score,19,1465,26.3573,26.35766387889637,-3.64e-04
+9(a),y: Quality Perception Score,20,1465,11.9496,11.949815961438897,-2.16e-04
+9(a),y: Quality Perception Score,21,1465,26.2434,26.243115451419282,2.85e-04
+9(a),y: Quality Perception Score,22,1465,22.2952,22.296241027261843,-1.04e-03
+9(a),y: Quality Perception Score,23,1465,36.9282,36.92905251819596,-8.53e-04
+9(a),y: Quality Perception Score,24,1465,11.5755,11.575331967393673,1.68e-04
+9(a),y: Quality Perception Score,25,1465,39.8356,39.83533778523426,2.62e-04
+9(a),y: Quality Perception Score,26,1465,49.6557,49.656168090478445,-4.68e-04
+9(a),y: Quality Perception Score,27,1465,34.8596,34.858920737328056,6.79e-04
+9(a),y: Quality Perception Score,28,1465,24.6512,24.650579275113408,6.21e-04
+9(a),y: Quality Perception Score,29,1465,37.8188,37.818446240592586,3.54e-04
+9(a),y: Quality Perception Score,30,1465,47.7087,47.70854731686404,1.53e-04
+9(a),y: Quality Perception Score,31,1465,50.8505,50.85035921183655,1.41e-04
+9(a),y: Quality Perception Score,32,1465,26.0052,26.004964198809482,2.36e-04
+9(a),y: Quality Perception Score,33,1465,12.4441,12.443283955768441,8.16e-04
+9(a),y: Quality Perception Score,34,1465,40.9269,40.926811198562284,8.88e-05
+9(a),y: Quality Perception Score,35,1465,16.2732,16.274012716409455,-8.13e-04
+9(a),y: Quality Perception Score,36,1465,22.5567,22.55674815719528,-4.82e-05
+9(a),y: Quality Perception Score,37,1465,33.789,33.78890366378087,9.63e-05
+9(a),y: Quality Perception Score,38,1465,45.6867,45.68576744142575,9.33e-04
+9(a),y: Quality Perception Score,39,1465,36.7961,36.79652916642412,-4.29e-04
+9(a),y: Quality Perception Score,40,1465,17.8654,17.866251961606274,-8.52e-04
+9(a),y: Quality Perception Score,41,1465,32.7884,32.788159120443524,2.41e-04
+9(a),y: Quality Perception Score,42,1465,22.9088,22.908114520773392,6.85e-04
+9(a),y: Quality Perception Score,43,1465,51.2531,51.25269878207795,4.01e-04
+9(a),y: Quality Perception Score,44,1465,45.6013,45.600516504439476,7.83e-04
+9(a),y: Quality Perception Score,45,1465,44.1049,44.10516699931481,-2.67e-04
+9(a),y: Quality Perception Score,46,1465,28.2395,28.240051312974778,-5.51e-04
+9(a),y: Quality Perception Score,47,1465,24.8712,24.87010001313449,1.10e-03
+9(a),y: Quality Perception Score,48,1465,17.2285,17.228405077094166,9.49e-05
+9(a),y: Quality Perception Score,49,1465,36.7496,36.749103472674456,4.97e-04
+9(a),y: Quality Perception Score,50,1465,27.5159,27.515755721531384,1.44e-04
+9(a),y: Quality Perception Score,51,1465,41.222,41.222096102446784,-9.61e-05
+9(a),y: Quality Perception Score,52,1465,31.6,31.600715897208346,-7.16e-04
+9(a),y: Quality Perception Score,53,1465,27.8175,27.81637318071616,1.13e-03
+9(a),y: Quality Perception Score,54,1465,23.9858,23.984888154907967,9.12e-04
+9(a),y: Quality Perception Score,55,1465,43.1211,43.12140078709498,-3.01e-04
+9(a),y: Quality Perception Score,56,1465,18.8829,18.88208734660207,8.13e-04
+9(a),y: Quality Perception Score,57,1465,18.8,18.800289808424534,-2.90e-04
+9(a),y: Quality Perception Score,58,1465,40.9903,40.98981444845844,4.86e-04
+9(a),y: Quality Perception Score,59,1465,46.8233,46.82422162166456,-9.22e-04
+9(a),y: Quality Perception Score,60,1465,43.9909,43.9902340502419,6.66e-04
+9(a),y: Quality Perception Score,61,1465,19.4577,19.45650067175384,1.20e-03
+9(a),y: Quality Perception Score,62,1465,36.7651,36.765285581897636,-1.86e-04
+9(a),y: Quality Perception Score,63,1465,44.0803,44.080291996792845,8.00e-06
+9(a),y: Quality Perception Score,64,1465,21.8473,21.84691052866653,3.89e-04
+9(a),y: Quality Perception Score,65,1465,26.3806,26.3806196320579,-1.96e-05
+9(a),y: Quality Perception Score,66,1465,11.1858,11.185722253450084,7.77e-05
+9(a),y: Quality Perception Score,67,1465,29.0499,29.04984078430338,5.92e-05
+9(a),y: Quality Perception Score,68,1465,19.6959,19.69666281327955,-7.63e-04
+9(a),y: Quality Perception Score,69,1465,43.134,43.13446280715488,-4.63e-04
+9(a),y: Quality Perception Score,70,1465,25.8318,25.830675341891126,1.12e-03
+9(a),y: Quality Perception Score,71,1465,18.5075,18.50855686300465,-1.06e-03
+9(a),y: Quality Perception Score,72,1465,38.3211,38.32202548760189,-9.25e-04
+9(a),y: Quality Perception Score,73,1465,17.9742,17.9746380830928,-4.38e-04
+9(a),y: Quality Perception Score,74,1465,47.8563,47.857367092897995,-1.07e-03
+9(a),y: Quality Perception Score,75,1465,21.2933,21.29238112885,9.19e-04
+9(a),y: Quality Perception Score,76,1465,34.4091,34.408243516020704,8.56e-04
+9(a),y: Quality Perception Score,77,1465,23.0978,23.096861231630474,9.39e-04
+9(a),y: Quality Perception Score,78,1465,18.1373,18.136852996953394,4.47e-04
+9(a),y: Quality Perception Score,79,1465,37.3606,37.359988896651636,6.11e-04
+9(a),y: Quality Perception Score,80,1465,28.3327,28.332268054131855,4.32e-04
+9(a),y: Quality Perception Score,81,1465,37.0331,37.032902022841526,1.98e-04
+9(a),y: Quality Perception Score,82,1465,17.0085,17.00905838404756,-5.58e-04
+9(a),y: Quality Perception Score,83,1465,25.1172,25.116382967811763,8.17e-04
+9(a),y: Quality Perception Score,84,1465,13.8836,13.882476388100892,1.12e-03
+9(a),y: Quality Perception Score,85,1465,16.1256,16.12444854768316,1.15e-03
+9(a),y: Quality Perception Score,86,1465,4.8273,4.827252374420187,4.76e-05
+9(a),y: Quality Perception Score,87,1465,37.5858,37.585162969280255,6.37e-04
+9(a),y: Quality Perception Score,88,1465,32.6822,32.68162894121084,5.71e-04
+9(a),y: Quality Perception Score,89,1465,23.4266,23.427134492544592,-5.34e-04
+9(a),y: Quality Perception Score,90,1465,22.5127,22.51258356252077,1.16e-04
+9(a),y: Quality Perception Score,91,1465,34.5308,34.53029056094438,5.09e-04
+9(a),y: Quality Perception Score,92,1465,18.7379,18.738146284585586,-2.46e-04
+9(a),y: Quality Perception Score,93,1465,42.611,42.61150295920389,-5.03e-04
+9(a),y: Quality Perception Score,94,1465,12.0583,12.05824187885354,5.81e-05
+9(a),y: Quality Perception Score,95,1465,25.2259,25.226389752555605,-4.90e-04
+9(a),y: Quality Perception Score,96,1465,22.0415,22.04045536622791,1.04e-03
+9(a),y: Quality Perception Score,97,1465,32.7366,32.736043665558725,5.56e-04
+9(a),y: Quality Perception Score,98,1465,27.7787,27.777806043255513,8.94e-04
+9(a),y: Quality Perception Score,99,1465,39.3023,39.30318684176474,-8.87e-04
+9(a),y: Quality Perception Score,100,1465,32.945,32.94494253325775,5.75e-05
+9(b),x: Visual Behavior Count,1,1365,42.0,42.0,0
+9(b),x: Visual Behavior Count,2,1366,7.0,7.0,0
+9(b),x: Visual Behavior Count,3,1367,4.0,4.0,0
+9(b),x: Visual Behavior Count,4,1368,5.0,5.0,0
+9(b),x: Visual Behavior Count,5,1369,9.0,9.0,0
+9(b),x: Visual Behavior Count,6,1370,17.0,17.0,0
+9(b),x: Visual Behavior Count,7,1371,16.0,16.0,0
+9(b),x: Visual Behavior Count,8,1372,1.0,1.0,0
+9(b),x: Visual Behavior Count,9,1373,27.0,27.0,0
+9(b),x: Visual Behavior Count,10,1374,5.0,5.0,0
+9(b),x: Visual Behavior Count,11,1375,8.0,8.0,0
+9(b),x: Visual Behavior Count,12,1376,32.0,32.0,0
+9(b),x: Visual Behavior Count,13,1377,43.0,43.0,0
+9(b),x: Visual Behavior Count,14,1378,49.0,49.0,0
+9(b),x: Visual Behavior Count,15,1379,29.0,29.0,0
+9(b),x: Visual Behavior Count,16,1380,50.0,50.0,0
+9(b),x: Visual Behavior Count,17,1381,28.0,28.0,0
+9(b),x: Visual Behavior Count,18,1382,26.0,26.0,0
+9(b),x: Visual Behavior Count,19,1383,17.0,17.0,0
+9(b),x: Visual Behavior Count,20,1384,22.0,22.0,0
+9(b),x: Visual Behavior Count,21,1385,25.0,25.0,0
+9(b),x: Visual Behavior Count,22,1386,4.0,4.0,0
+9(b),x: Visual Behavior Count,23,1387,45.0,45.0,0
+9(b),x: Visual Behavior Count,24,1388,4.0,4.0,0
+9(b),x: Visual Behavior Count,25,1389,22.0,22.0,0
+9(b),x: Visual Behavior Count,26,1390,42.0,42.0,0
+9(b),x: Visual Behavior Count,27,1391,20.0,20.0,0
+9(b),x: Visual Behavior Count,28,1392,31.0,31.0,0
+9(b),x: Visual Behavior Count,29,1393,41.0,41.0,0
+9(b),x: Visual Behavior Count,30,1394,45.0,45.0,0
+9(b),x: Visual Behavior Count,31,1395,47.0,47.0,0
+9(b),x: Visual Behavior Count,32,1396,10.0,10.0,0
+9(b),x: Visual Behavior Count,33,1397,13.0,13.0,0
+9(b),x: Visual Behavior Count,34,1398,45.0,45.0,0
+9(b),x: Visual Behavior Count,35,1399,30.0,30.0,0
+9(b),x: Visual Behavior Count,36,1400,26.0,26.0,0
+9(b),x: Visual Behavior Count,37,1401,31.0,31.0,0
+9(b),x: Visual Behavior Count,38,1402,41.0,41.0,0
+9(b),x: Visual Behavior Count,39,1403,27.0,27.0,0
+9(b),x: Visual Behavior Count,40,1404,11.0,11.0,0
+9(b),x: Visual Behavior Count,41,1405,23.0,23.0,0
+9(b),x: Visual Behavior Count,42,1406,22.0,22.0,0
+9(b),x: Visual Behavior Count,43,1407,49.0,49.0,0
+9(b),x: Visual Behavior Count,44,1408,32.0,32.0,0
+9(b),x: Visual Behavior Count,45,1409,35.0,35.0,0
+9(b),x: Visual Behavior Count,46,1410,37.0,37.0,0
+9(b),x: Visual Behavior Count,47,1411,18.0,18.0,0
+9(b),x: Visual Behavior Count,48,1412,26.0,26.0,0
+9(b),x: Visual Behavior Count,49,1413,28.0,28.0,0
+9(b),x: Visual Behavior Count,50,1414,8.0,8.0,0
+9(b),x: Visual Behavior Count,51,1415,29.0,29.0,0
+9(b),x: Visual Behavior Count,52,1416,35.0,35.0,0
+9(b),x: Visual Behavior Count,53,1417,22.0,22.0,0
+9(b),x: Visual Behavior Count,54,1418,42.0,42.0,0
+9(b),x: Visual Behavior Count,55,1419,37.0,37.0,0
+9(b),x: Visual Behavior Count,56,1420,19.0,19.0,0
+9(b),x: Visual Behavior Count,57,1421,23.0,23.0,0
+9(b),x: Visual Behavior Count,58,1422,20.0,20.0,0
+9(b),x: Visual Behavior Count,59,1423,39.0,39.0,0
+9(b),x: Visual Behavior Count,60,1424,37.0,37.0,0
+9(b),x: Visual Behavior Count,61,1425,22.0,22.0,0
+9(b),x: Visual Behavior Count,62,1426,35.0,35.0,0
+9(b),x: Visual Behavior Count,63,1427,48.0,48.0,0
+9(b),x: Visual Behavior Count,64,1428,40.0,40.0,0
+9(b),x: Visual Behavior Count,65,1429,36.0,36.0,0
+9(b),x: Visual Behavior Count,66,1430,6.0,6.0,0
+9(b),x: Visual Behavior Count,67,1431,20.0,20.0,0
+9(b),x: Visual Behavior Count,68,1432,30.0,30.0,0
+9(b),x: Visual Behavior Count,69,1433,23.0,23.0,0
+9(b),x: Visual Behavior Count,70,1434,3.0,3.0,0
+9(b),x: Visual Behavior Count,71,1435,12.0,12.0,0
+9(b),x: Visual Behavior Count,72,1436,42.0,42.0,0
+9(b),x: Visual Behavior Count,73,1437,1.0,1.0,0
+9(b),x: Visual Behavior Count,74,1438,44.0,44.0,0
+9(b),x: Visual Behavior Count,75,1439,4.0,4.0,0
+9(b),x: Visual Behavior Count,76,1440,34.0,34.0,0
+9(b),x: Visual Behavior Count,77,1441,26.0,26.0,0
+9(b),x: Visual Behavior Count,78,1442,11.0,11.0,0
+9(b),x: Visual Behavior Count,79,1443,29.0,29.0,0
+9(b),x: Visual Behavior Count,80,1444,7.0,7.0,0
+9(b),x: Visual Behavior Count,81,1445,34.0,34.0,0
+9(b),x: Visual Behavior Count,82,1446,30.0,30.0,0
+9(b),x: Visual Behavior Count,83,1447,3.0,3.0,0
+9(b),x: Visual Behavior Count,84,1448,3.0,3.0,0
+9(b),x: Visual Behavior Count,85,1449,8.0,8.0,0
+9(b),x: Visual Behavior Count,86,1450,1.0,1.0,0
+9(b),x: Visual Behavior Count,87,1451,22.0,22.0,0
+9(b),x: Visual Behavior Count,88,1452,42.0,42.0,0
+9(b),x: Visual Behavior Count,89,1453,31.0,31.0,0
+9(b),x: Visual Behavior Count,90,1454,27.0,27.0,0
+9(b),x: Visual Behavior Count,91,1455,44.0,44.0,0
+9(b),x: Visual Behavior Count,92,1456,5.0,5.0,0
+9(b),x: Visual Behavior Count,93,1457,46.0,46.0,0
+9(b),x: Visual Behavior Count,94,1458,6.0,6.0,0
+9(b),x: Visual Behavior Count,95,1459,26.0,26.0,0
+9(b),x: Visual Behavior Count,96,1460,8.0,8.0,0
+9(b),x: Visual Behavior Count,97,1461,28.0,28.0,0
+9(b),x: Visual Behavior Count,98,1462,1.0,1.0,0
+9(b),x: Visual Behavior Count,99,1463,39.0,39.0,0
+9(b),x: Visual Behavior Count,100,1464,43.0,43.0,0
+9(b),y: Quality Perception Score,1,1465,35.8926,35.893633413605784,-1.03e-03
+9(b),y: Quality Perception Score,2,1465,29.9767,29.97674417367255,-4.42e-05
+9(b),y: Quality Perception Score,3,1465,25.4318,25.43183595643237,-3.60e-05
+9(b),y: Quality Perception Score,4,1465,20.6771,20.67726778544528,-1.68e-04
+9(b),y: Quality Perception Score,5,1465,5.0266,5.027299013810451,-6.99e-04
+9(b),y: Quality Perception Score,6,1465,9.1807,9.180618559243035,8.14e-05
+9(b),y: Quality Perception Score,7,1465,25.2337,25.23353936334238,1.61e-04
+9(b),y: Quality Perception Score,8,1465,11.6156,11.616211762356826,-6.12e-04
+9(b),y: Quality Perception Score,9,1465,39.7813,39.78032610826393,9.74e-04
+9(b),y: Quality Perception Score,10,1465,33.5159,33.51670392712914,-8.04e-04
+9(b),y: Quality Perception Score,11,1465,12.7418,12.741471286602597,3.29e-04
+9(b),y: Quality Perception Score,12,1465,38.4764,38.47723480400126,-8.35e-04
+9(b),y: Quality Perception Score,13,1465,49.9327,49.931664230170334,1.04e-03
+9(b),y: Quality Perception Score,14,1465,42.958,42.957106740492556,8.93e-04
+9(b),y: Quality Perception Score,15,1465,40.5502,40.550291009868076,-9.10e-05
+9(b),y: Quality Perception Score,16,1465,57.0667,57.06653068579216,1.69e-04
+9(b),y: Quality Perception Score,17,1465,31.6932,31.693221427479493,-2.14e-05
+9(b),y: Quality Perception Score,18,1465,34.6318,34.63105697982438,7.43e-04
+9(b),y: Quality Perception Score,19,1465,26.3573,26.35766387889637,-3.64e-04
+9(b),y: Quality Perception Score,20,1465,11.9496,11.949815961438897,-2.16e-04
+9(b),y: Quality Perception Score,21,1465,26.2434,26.243115451419282,2.85e-04
+9(b),y: Quality Perception Score,22,1465,22.2952,22.296241027261843,-1.04e-03
+9(b),y: Quality Perception Score,23,1465,36.9282,36.92905251819596,-8.53e-04
+9(b),y: Quality Perception Score,24,1465,11.5755,11.575331967393673,1.68e-04
+9(b),y: Quality Perception Score,25,1465,39.8356,39.83533778523426,2.62e-04
+9(b),y: Quality Perception Score,26,1465,49.6557,49.656168090478445,-4.68e-04
+9(b),y: Quality Perception Score,27,1465,34.8596,34.858920737328056,6.79e-04
+9(b),y: Quality Perception Score,28,1465,24.6512,24.650579275113408,6.21e-04
+9(b),y: Quality Perception Score,29,1465,37.8188,37.818446240592586,3.54e-04
+9(b),y: Quality Perception Score,30,1465,47.7087,47.70854731686404,1.53e-04
+9(b),y: Quality Perception Score,31,1465,50.8505,50.85035921183655,1.41e-04
+9(b),y: Quality Perception Score,32,1465,26.0052,26.004964198809482,2.36e-04
+9(b),y: Quality Perception Score,33,1465,12.4441,12.443283955768441,8.16e-04
+9(b),y: Quality Perception Score,34,1465,40.9269,40.926811198562284,8.88e-05
+9(b),y: Quality Perception Score,35,1465,16.2732,16.274012716409455,-8.13e-04
+9(b),y: Quality Perception Score,36,1465,22.5567,22.55674815719528,-4.82e-05
+9(b),y: Quality Perception Score,37,1465,33.789,33.78890366378087,9.63e-05
+9(b),y: Quality Perception Score,38,1465,45.6867,45.68576744142575,9.33e-04
+9(b),y: Quality Perception Score,39,1465,36.7961,36.79652916642412,-4.29e-04
+9(b),y: Quality Perception Score,40,1465,17.8654,17.866251961606274,-8.52e-04
+9(b),y: Quality Perception Score,41,1465,32.7884,32.788159120443524,2.41e-04
+9(b),y: Quality Perception Score,42,1465,22.9088,22.908114520773392,6.85e-04
+9(b),y: Quality Perception Score,43,1465,51.2531,51.25269878207795,4.01e-04
+9(b),y: Quality Perception Score,44,1465,45.6013,45.600516504439476,7.83e-04
+9(b),y: Quality Perception Score,45,1465,44.1049,44.10516699931481,-2.67e-04
+9(b),y: Quality Perception Score,46,1465,28.2395,28.240051312974778,-5.51e-04
+9(b),y: Quality Perception Score,47,1465,24.8712,24.87010001313449,1.10e-03
+9(b),y: Quality Perception Score,48,1465,17.2285,17.228405077094166,9.49e-05
+9(b),y: Quality Perception Score,49,1465,36.7496,36.749103472674456,4.97e-04
+9(b),y: Quality Perception Score,50,1465,27.5159,27.515755721531384,1.44e-04
+9(b),y: Quality Perception Score,51,1465,41.222,41.222096102446784,-9.61e-05
+9(b),y: Quality Perception Score,52,1465,31.6,31.600715897208346,-7.16e-04
+9(b),y: Quality Perception Score,53,1465,27.8175,27.81637318071616,1.13e-03
+9(b),y: Quality Perception Score,54,1465,23.9858,23.984888154907967,9.12e-04
+9(b),y: Quality Perception Score,55,1465,43.1211,43.12140078709498,-3.01e-04
+9(b),y: Quality Perception Score,56,1465,18.8829,18.88208734660207,8.13e-04
+9(b),y: Quality Perception Score,57,1465,18.8,18.800289808424534,-2.90e-04
+9(b),y: Quality Perception Score,58,1465,40.9903,40.98981444845844,4.86e-04
+9(b),y: Quality Perception Score,59,1465,46.8233,46.82422162166456,-9.22e-04
+9(b),y: Quality Perception Score,60,1465,43.9909,43.9902340502419,6.66e-04
+9(b),y: Quality Perception Score,61,1465,19.4577,19.45650067175384,1.20e-03
+9(b),y: Quality Perception Score,62,1465,36.7651,36.765285581897636,-1.86e-04
+9(b),y: Quality Perception Score,63,1465,44.0803,44.080291996792845,8.00e-06
+9(b),y: Quality Perception Score,64,1465,21.8473,21.84691052866653,3.89e-04
+9(b),y: Quality Perception Score,65,1465,26.3806,26.3806196320579,-1.96e-05
+9(b),y: Quality Perception Score,66,1465,11.1858,11.185722253450084,7.77e-05
+9(b),y: Quality Perception Score,67,1465,29.0499,29.04984078430338,5.92e-05
+9(b),y: Quality Perception Score,68,1465,19.6959,19.69666281327955,-7.63e-04
+9(b),y: Quality Perception Score,69,1465,43.134,43.13446280715488,-4.63e-04
+9(b),y: Quality Perception Score,70,1465,25.8318,25.830675341891126,1.12e-03
+9(b),y: Quality Perception Score,71,1465,18.5075,18.50855686300465,-1.06e-03
+9(b),y: Quality Perception Score,72,1465,38.3211,38.32202548760189,-9.25e-04
+9(b),y: Quality Perception Score,73,1465,17.9742,17.9746380830928,-4.38e-04
+9(b),y: Quality Perception Score,74,1465,47.8563,47.857367092897995,-1.07e-03
+9(b),y: Quality Perception Score,75,1465,21.2933,21.29238112885,9.19e-04
+9(b),y: Quality Perception Score,76,1465,34.4091,34.408243516020704,8.56e-04
+9(b),y: Quality Perception Score,77,1465,23.0978,23.096861231630474,9.39e-04
+9(b),y: Quality Perception Score,78,1465,18.1373,18.136852996953394,4.47e-04
+9(b),y: Quality Perception Score,79,1465,37.3606,37.359988896651636,6.11e-04
+9(b),y: Quality Perception Score,80,1465,28.3327,28.332268054131855,4.32e-04
+9(b),y: Quality Perception Score,81,1465,37.0331,37.032902022841526,1.98e-04
+9(b),y: Quality Perception Score,82,1465,17.0085,17.00905838404756,-5.58e-04
+9(b),y: Quality Perception Score,83,1465,25.1172,25.116382967811763,8.17e-04
+9(b),y: Quality Perception Score,84,1465,13.8836,13.882476388100892,1.12e-03
+9(b),y: Quality Perception Score,85,1465,16.1256,16.12444854768316,1.15e-03
+9(b),y: Quality Perception Score,86,1465,4.8273,4.827252374420187,4.76e-05
+9(b),y: Quality Perception Score,87,1465,37.5858,37.585162969280255,6.37e-04
+9(b),y: Quality Perception Score,88,1465,32.6822,32.68162894121084,5.71e-04
+9(b),y: Quality Perception Score,89,1465,23.4266,23.427134492544592,-5.34e-04
+9(b),y: Quality Perception Score,90,1465,22.5127,22.51258356252077,1.16e-04
+9(b),y: Quality Perception Score,91,1465,34.5308,34.53029056094438,5.09e-04
+9(b),y: Quality Perception Score,92,1465,18.7379,18.738146284585586,-2.46e-04
+9(b),y: Quality Perception Score,93,1465,42.611,42.61150295920389,-5.03e-04
+9(b),y: Quality Perception Score,94,1465,12.0583,12.05824187885354,5.81e-05
+9(b),y: Quality Perception Score,95,1465,25.2259,25.226389752555605,-4.90e-04
+9(b),y: Quality Perception Score,96,1465,22.0415,22.04045536622791,1.04e-03
+9(b),y: Quality Perception Score,97,1465,32.7366,32.736043665558725,5.56e-04
+9(b),y: Quality Perception Score,98,1465,27.7787,27.777806043255513,8.94e-04
+9(b),y: Quality Perception Score,99,1465,39.3023,39.30318684176474,-8.87e-04
+9(b),y: Quality Perception Score,100,1465,32.945,32.94494253325775,5.75e-05
+9(c),"y: Quality Perception Score, positive",1,1566,82.0002,82.0,2.00e-04
+9(c),"y: Quality Perception Score, positive",2,1567,87.0013,87.0,1.30e-03
+9(c),"y: Quality Perception Score, positive",3,1568,70.9987,71.0,-1.30e-03
+9(c),"y: Quality Perception Score, positive",4,1569,87.0013,87.0,1.30e-03
+9(c),"y: Quality Perception Score, positive",5,1570,77.9987,78.0,-1.30e-03
+9(c),"y: Quality Perception Score, positive",6,1571,76.9992,77.0,-8.00e-04
+9(c),"y: Quality Perception Score, positive",7,1572,76.9992,77.0,-8.00e-04
+9(c),"y: Quality Perception Score, positive",8,1573,74.0007,74.0,7.00e-04
+9(c),"y: Quality Perception Score, positive",9,1574,98.9987,99.0,-1.30e-03
+9(c),"y: Quality Perception Score, positive",10,1575,98.9987,99.0,-1.30e-03
+9(c),"y: Quality Perception Score, positive",11,1576,95.0007,95.0,7.00e-04
+9(c),"y: Quality Perception Score, positive",12,1577,91.9987,92.0,-1.30e-03
+9(c),"y: Quality Perception Score, positive",13,1578,75.0002,75.0,2.00e-04
+9(c),"y: Quality Perception Score, positive",14,1579,81.0007,81.0,7.00e-04
+9(c),"y: Quality Perception Score, positive",15,1580,75.0002,75.0,2.00e-04
+9(c),"y: Quality Perception Score, positive",16,1581,69.9992,70.0,-8.00e-04
+9(c),"y: Quality Perception Score, positive",17,1582,79.0,79.0,0
+9(c),"y: Quality Perception Score, positive",18,1583,90.9992,91.0,-8.00e-04
+9(c),"y: Quality Perception Score, positive",19,1584,89.0002,89.0,2.00e-04
+9(c),"y: Quality Perception Score, positive",20,1585,86.0,86.0,0
+9(c),"y: Quality Perception Score, positive",21,1586,82.9997,83.0,-3.00e-04
+9(c),"y: Quality Perception Score, positive",22,1587,77.9987,78.0,-1.30e-03
+9(c),"y: Quality Perception Score, positive",23,1588,84.9987,85.0,-1.30e-03
+9(c),"y: Quality Perception Score, positive",24,1589,93.0,93.0,0
+9(c),"y: Quality Perception Score, positive",25,1590,93.0,93.0,0
+9(c),"y: Quality Perception Score, positive",26,1591,87.0013,87.0,1.30e-03
+9(c),"y: Quality Perception Score, positive",27,1592,93.0,93.0,0
+9(c),"y: Quality Perception Score, positive",28,1593,89.9997,90.0,-3.00e-04
+9(c),"y: Quality Perception Score, positive",29,1594,73.0013,73.0,1.30e-03
+9(c),"y: Quality Perception Score, positive",30,1595,84.9987,85.0,-1.30e-03
+9(c),"y: Quality Perception Score, negative",1,1596,40.0002,40.0,2.00e-04
+9(c),"y: Quality Perception Score, negative",2,1597,32.0007,32.0,7.00e-04
+9(c),"y: Quality Perception Score, negative",3,1598,33.9997,34.0,-3.00e-04
+9(c),"y: Quality Perception Score, negative",4,1599,35.9986,36.0,-1.40e-03
+9(c),"y: Quality Perception Score, negative",5,1600,49.9986,50.0,-1.40e-03
+9(c),"y: Quality Perception Score, negative",6,1601,42.9987,43.0,-1.30e-03
+9(c),"y: Quality Perception Score, negative",7,1602,51.0,51.0,0
+9(c),"y: Quality Perception Score, negative",8,1603,37.0,37.0,0
+9(c),"y: Quality Perception Score, negative",9,1604,30.0,30.0,0
+9(c),"y: Quality Perception Score, negative",10,1605,46.0007,46.0,7.00e-04
+9(c),"y: Quality Perception Score, negative",11,1606,38.0013,38.0,1.30e-03
+9(c),"y: Quality Perception Score, negative",12,1607,59.0013,59.0,1.30e-03
+9(c),"y: Quality Perception Score, negative",13,1608,58.0,58.0,0
+9(c),"y: Quality Perception Score, negative",14,1609,41.9992,42.0,-8.00e-04
+9(c),"y: Quality Perception Score, negative",15,1610,30.0,30.0,0
+9(c),"y: Quality Perception Score, negative",16,1611,49.9986,50.0,-1.40e-03
+9(c),"y: Quality Perception Score, negative",17,1612,54.9997,55.0,-3.00e-04
+9(c),"y: Quality Perception Score, negative",18,1613,60.0007,60.0,7.00e-04
+9(c),"y: Quality Perception Score, negative",19,1614,31.0013,31.0,1.30e-03
+9(c),"y: Quality Perception Score, negative",20,1615,42.9987,43.0,-1.30e-03
+9(c),"y: Quality Perception Score, negative",21,1616,47.9997,48.0,-3.00e-04
+9(c),"y: Quality Perception Score, negative",22,1617,51.0,51.0,0
+9(c),"y: Quality Perception Score, negative",23,1618,52.0013,52.0,1.30e-03
+9(c),"y: Quality Perception Score, negative",24,1619,49.9986,50.0,-1.40e-03
+9(c),"y: Quality Perception Score, negative",25,1620,52.0013,52.0,1.30e-03
+9(c),"y: Quality Perception Score, negative",26,1621,40.9997,41.0,-3.00e-04
+9(c),"y: Quality Perception Score, negative",27,1622,47.9997,48.0,-3.00e-04
+9(c),"y: Quality Perception Score, negative",28,1623,33.0002,33.0,2.00e-04
+9(c),"y: Quality Perception Score, negative",29,1624,31.0013,31.0,1.30e-03
+9(c),"y: Quality Perception Score, negative",30,1625,60.0007,60.0,7.00e-04
+9(c),"y: Quality Perception Score, neutral",1,1626,58.0,58.0,0
+9(c),"y: Quality Perception Score, neutral",2,1627,68.0002,68.0,2.00e-04
+9(c),"y: Quality Perception Score, neutral",3,1628,79.0,79.0,0
+9(c),"y: Quality Perception Score, neutral",4,1629,54.9997,55.0,-3.00e-04
+9(c),"y: Quality Perception Score, neutral",5,1630,54.9997,55.0,-3.00e-04
+9(c),"y: Quality Perception Score, neutral",6,1631,60.0007,60.0,7.00e-04
+9(c),"y: Quality Perception Score, neutral",7,1632,77.9987,78.0,-1.30e-03
+9(c),"y: Quality Perception Score, neutral",8,1633,61.9997,62.0,-3.00e-04
+9(c),"y: Quality Perception Score, neutral",9,1634,58.0,58.0,0
+9(c),"y: Quality Perception Score, neutral",10,1635,54.0002,54.0,2.00e-04
+9(c),"y: Quality Perception Score, neutral",11,1636,61.9997,62.0,-3.00e-04
+9(c),"y: Quality Perception Score, neutral",12,1637,61.0002,61.0,2.00e-04
+9(c),"y: Quality Perception Score, neutral",13,1638,54.0002,54.0,2.00e-04
+9(c),"y: Quality Perception Score, neutral",14,1639,62.9992,63.0,-8.00e-04
+9(c),"y: Quality Perception Score, neutral",15,1640,52.0013,52.0,1.30e-03
+9(c),"y: Quality Perception Score, neutral",16,1641,68.9997,69.0,-3.00e-04
+9(c),"y: Quality Perception Score, neutral",17,1642,49.9986,50.0,-1.40e-03
+9(c),"y: Quality Perception Score, neutral",18,1643,67.0007,67.0,7.00e-04
+9(c),"y: Quality Perception Score, neutral",19,1644,74.0007,74.0,7.00e-04
+9(c),"y: Quality Perception Score, neutral",20,1645,56.9987,57.0,-1.30e-03
+9(c),"y: Quality Perception Score, neutral",21,1646,62.9992,63.0,-8.00e-04
+9(c),"y: Quality Perception Score, neutral",22,1647,67.0007,67.0,7.00e-04
+9(c),"y: Quality Perception Score, neutral",23,1648,51.0,51.0,0
+9(c),"y: Quality Perception Score, neutral",24,1649,65.0,65.0,0
+9(c),"y: Quality Perception Score, neutral",25,1650,68.9997,69.0,-3.00e-04
+9(c),"y: Quality Perception Score, neutral",26,1651,55.9992,56.0,-8.00e-04
+9(c),"y: Quality Perception Score, neutral",27,1652,75.0002,75.0,2.00e-04
+9(c),"y: Quality Perception Score, neutral",28,1653,80.0013,80.0,1.30e-03
+9(c),"y: Quality Perception Score, neutral",29,1654,75.9997,76.0,-3.00e-04
+9(c),"y: Quality Perception Score, neutral",30,1655,65.0,65.0,0
+8(b),x: Visual Behavior Complexity,1,5793,4.35,4.34984157549178,1.58e-04
+8(b),x: Visual Behavior Complexity,2,5794,5.5786,5.578649613229816,-4.96e-05
+8(b),x: Visual Behavior Complexity,3,5795,6.3878,6.3878212930652625,-2.13e-05
+8(b),x: Visual Behavior Complexity,4,5796,0.3421,0.3421741329258954,-7.41e-05
+8(b),x: Visual Behavior Complexity,5,5797,7.099,7.099004472911962,-4.47e-06
+8(b),x: Visual Behavior Complexity,6,5798,1.6932,1.693239484545338,-3.95e-05
+8(b),x: Visual Behavior Complexity,7,5799,5.9339,5.933824732103531,7.53e-05
+8(b),x: Visual Behavior Complexity,8,5800,6.0807,6.08064919326455,5.08e-05
+8(b),x: Visual Behavior Complexity,9,5801,7.7236,7.723595869868945,4.13e-06
+8(b),x: Visual Behavior Complexity,10,5802,0.5627,0.5627361574239265,-3.62e-05
+8(b),x: Visual Behavior Complexity,11,5803,8.5474,8.547251469484433,1.49e-04
+8(b),x: Visual Behavior Complexity,12,5804,3.8429,3.8428432554440493,5.67e-05
+8(b),x: Visual Behavior Complexity,13,5805,3.9961,3.9961896102885763,-8.96e-05
+8(b),x: Visual Behavior Complexity,14,5806,3.2541,3.25417485398251,-7.49e-05
+8(b),x: Visual Behavior Complexity,15,5807,5.5537,5.553901104861417,-2.01e-04
+8(b),x: Visual Behavior Complexity,16,5808,2.9541,2.954201032196112,-1.01e-04
+8(b),x: Visual Behavior Complexity,17,5809,3.6612,3.6612000203435624,-2.03e-08
+8(b),x: Visual Behavior Complexity,18,5810,3.4904,3.4904832867161217,-8.33e-05
+8(b),x: Visual Behavior Complexity,19,5811,6.3022,6.3022405553810525,-4.06e-05
+8(b),x: Visual Behavior Complexity,20,5812,6.6444,6.64442080806904,-2.08e-05
+8(b),x: Visual Behavior Complexity,21,5813,9.921,9.920963366168959,3.66e-05
+8(b),x: Visual Behavior Complexity,22,5814,9.4436,9.443612621620693,-1.26e-05
+8(b),x: Visual Behavior Complexity,23,5815,3.5035,3.5034786186645492,2.14e-05
+8(b),x: Visual Behavior Complexity,24,5816,1.93,1.929979448765533,2.06e-05
+8(b),x: Visual Behavior Complexity,25,5817,9.1957,9.195761383726468,-6.14e-05
+8(b),x: Visual Behavior Complexity,26,5818,2.8871,2.886920503324152,1.79e-04
+8(b),x: Visual Behavior Complexity,27,5819,5.5084,5.508594275113331,-1.94e-04
+8(b),x: Visual Behavior Complexity,28,5820,9.1932,9.193241538143273,-4.15e-05
+8(b),x: Visual Behavior Complexity,29,5821,0.9006,0.900485221385604,1.15e-04
+8(b),x: Visual Behavior Complexity,30,5822,2.577,2.576963022031058,3.70e-05
+8(b),x: Visual Behavior Complexity,31,5823,4.2706,4.270479577076492,1.20e-04
+8(b),x: Visual Behavior Complexity,32,5824,5.7773,5.7772329004073715,6.71e-05
+8(b),x: Visual Behavior Complexity,33,5825,8.9953,8.995213948890662,8.61e-05
+8(b),x: Visual Behavior Complexity,34,5826,2.1822,2.182256169928689,-5.62e-05
+8(b),x: Visual Behavior Complexity,35,5827,9.6702,9.670318844734142,-1.19e-04
+8(b),x: Visual Behavior Complexity,36,5828,4.3399,4.339813780346102,8.62e-05
+8(b),x: Visual Behavior Complexity,37,5829,7.8481,7.848224231745008,-1.24e-04
+8(b),x: Visual Behavior Complexity,38,5830,5.2522,5.252338446204924,-1.38e-04
+8(b),x: Visual Behavior Complexity,39,5831,3.3129,3.3127685282445505,1.31e-04
+8(b),x: Visual Behavior Complexity,40,5832,4.3159,4.315936467621208,-3.65e-05
+8(b),x: Visual Behavior Complexity,41,5833,7.179,7.179016010193754,-1.60e-05
+8(b),x: Visual Behavior Complexity,42,5834,9.162,9.16212078117228,-1.21e-04
+8(b),x: Visual Behavior Complexity,43,5835,8.9002,8.900279873680583,-7.99e-05
+8(b),x: Visual Behavior Complexity,44,5836,1.347,1.347060583768931,-6.06e-05
+8(b),x: Visual Behavior Complexity,45,5837,1.1991,1.1991275539726254,-2.76e-05
+8(b),x: Visual Behavior Complexity,46,5838,8.9346,8.934524210838443,7.58e-05
+8(b),x: Visual Behavior Complexity,47,5839,6.5309,6.530855417527163,4.46e-05
+8(b),x: Visual Behavior Complexity,48,5840,0.4028,0.4027807667755856,1.92e-05
+8(b),x: Visual Behavior Complexity,49,5841,5.047,5.047159635545675,-1.60e-04
+8(b),x: Visual Behavior Complexity,50,5842,8.9444,8.944534654132248,-1.35e-04
+8(b),x: Visual Behavior Complexity,51,5843,3.8573,3.85728464443744,1.54e-05
+8(b),x: Visual Behavior Complexity,52,5844,2.9204,2.920518778580271,-1.19e-04
+8(b),x: Visual Behavior Complexity,53,5845,2.3403,2.3403656997251856,-6.57e-05
+8(b),x: Visual Behavior Complexity,54,5846,2.0095,2.0094835736579197,1.64e-05
+8(b),x: Visual Behavior Complexity,55,5847,3.8032,3.803060632712717,1.39e-04
+8(b),x: Visual Behavior Complexity,56,5848,5.9477,5.947901422486487,-2.01e-04
+8(b),x: Visual Behavior Complexity,57,5849,2.6837,2.6838597496434646,-1.60e-04
+8(b),x: Visual Behavior Complexity,58,5850,6.2245,6.224426419675728,7.36e-05
+8(b),x: Visual Behavior Complexity,59,5851,8.0455,8.045673098822828,-1.73e-04
+8(b),x: Visual Behavior Complexity,60,5852,1.0397,1.0397125852275024,-1.26e-05
+8(b),x: Visual Behavior Complexity,61,5853,7.2923,7.292403074954849,-1.03e-04
+8(b),x: Visual Behavior Complexity,62,5854,6.4859,6.48590264415262,-2.64e-06
+8(b),x: Visual Behavior Complexity,63,5855,4.7466,4.746546233547857,5.38e-05
+8(b),x: Visual Behavior Complexity,64,5856,9.329,9.329121100397073,-1.21e-04
+8(b),x: Visual Behavior Complexity,65,5857,0.9644,0.9644367934215237,-3.68e-05
+8(b),x: Visual Behavior Complexity,66,5858,5.9912,5.991069183654264,1.31e-04
+8(b),x: Visual Behavior Complexity,67,5859,2.3358,2.335647092155443,1.53e-04
+8(b),x: Visual Behavior Complexity,68,5860,0.3234,0.32328338206969676,1.17e-04
+8(b),x: Visual Behavior Complexity,69,5861,5.7987,5.7985926377527655,1.07e-04
+8(b),x: Visual Behavior Complexity,70,5862,8.4219,8.421981523406103,-8.15e-05
+8(b),x: Visual Behavior Complexity,71,5863,5.5691,5.568969881222943,1.30e-04
+8(b),x: Visual Behavior Complexity,72,5864,8.3987,8.398829899819674,-1.30e-04
+8(b),x: Visual Behavior Complexity,73,5865,2.0496,2.0495227366800925,7.73e-05
+8(b),x: Visual Behavior Complexity,74,5866,6.2125,6.212548868128129,-4.89e-05
+8(b),x: Visual Behavior Complexity,75,5867,1.7403,1.7402088729690701,9.11e-05
+8(b),x: Visual Behavior Complexity,76,5868,2.8953,2.8953981877972277,-9.82e-05
+8(b),x: Visual Behavior Complexity,77,5869,0.185,0.18502935319003155,-2.94e-05
+8(b),x: Visual Behavior Complexity,78,5870,7.015,7.014963901539795,3.61e-05
+8(b),x: Visual Behavior Complexity,79,5871,9.5208,9.520913717602996,-1.14e-04
+8(b),x: Visual Behavior Complexity,80,5872,7.4901,7.490093350455821,6.65e-06
+8(b),x: Visual Behavior Complexity,81,5873,7.5672,7.567273894829381,-7.39e-05
+8(b),x: Visual Behavior Complexity,82,5874,5.4208,5.42089075444797,-9.08e-05
+8(b),x: Visual Behavior Complexity,83,5875,2.8208,2.8206287287902687,1.71e-04
+8(b),x: Visual Behavior Complexity,84,5876,2.4489,2.4487484689016616,1.52e-04
+8(b),x: Visual Behavior Complexity,85,5877,2.8631,2.8631821782441893,-8.22e-05
+8(b),x: Visual Behavior Complexity,86,5878,9.6313,9.631344102300151,-4.41e-05
+8(b),x: Visual Behavior Complexity,87,5879,2.3069,2.3069534563493175,-5.35e-05
+8(b),x: Visual Behavior Complexity,88,5880,5.3732,5.373214134360839,-1.41e-05
+8(b),x: Visual Behavior Complexity,89,5881,2.05,2.0500825221762673,-8.25e-05
+8(b),x: Visual Behavior Complexity,90,5882,4.3402,4.340412945516889,-2.13e-04
+8(b),x: Visual Behavior Complexity,91,5883,1.4223,1.4221197246912576,1.80e-04
+8(b),x: Visual Behavior Complexity,92,5884,3.756,3.755837749659783,1.62e-04
+8(b),x: Visual Behavior Complexity,93,5885,7.9358,7.9356062678743635,1.94e-04
+8(b),x: Visual Behavior Complexity,94,5886,8.1283,8.128156508550273,1.43e-04
+8(b),x: Visual Behavior Complexity,95,5887,9.038,9.037909064591654,9.09e-05
+8(b),x: Visual Behavior Complexity,96,5888,5.4037,5.403757341658279,-5.73e-05
+8(b),x: Visual Behavior Complexity,97,5889,8.1786,8.178633122312526,-3.31e-05
+8(b),x: Visual Behavior Complexity,98,5890,7.0841,7.08416645332428,-6.65e-05
+8(b),x: Visual Behavior Complexity,99,5891,0.432,0.4320885188664292,-8.85e-05
+8(b),x: Visual Behavior Complexity,100,5892,1.4594,1.459459804197163,-5.98e-05
+8(b),y: Acceptance Score,1,5893,2.6832,2.683130285344305,6.97e-05
+8(b),y: Acceptance Score,2,5893,3.8314,3.8314326566746137,-3.27e-05
+8(b),y: Acceptance Score,3,5893,3.1875,3.1873600266848143,1.40e-04
+8(b),y: Acceptance Score,4,5893,-1.0141,-1.0143331698996119,2.33e-04
+8(b),y: Acceptance Score,5,5893,5.2368,5.23665145900064,1.49e-04
+8(b),y: Acceptance Score,6,5893,3.8934,3.893682603117928,-2.83e-04
+8(b),y: Acceptance Score,7,5893,4.7139,4.713874065227854,2.59e-05
+8(b),y: Acceptance Score,8,5893,3.5287,3.528616701212524,8.33e-05
+8(b),y: Acceptance Score,9,5893,6.8912,6.891063437268451,1.37e-04
+8(b),y: Acceptance Score,10,5893,-0.8073,-0.8071986807473466,-1.01e-04
+8(b),y: Acceptance Score,11,5893,9.0717,9.071572552053405,1.27e-04
+8(b),y: Acceptance Score,12,5893,3.3802,3.3802717750065527,-7.18e-05
+8(b),y: Acceptance Score,13,5893,1.025,1.025155793239532,-1.56e-04
+8(b),y: Acceptance Score,14,5893,4.4151,4.414821189225332,2.79e-04
+8(b),y: Acceptance Score,15,5893,4.8259,4.825998362961212,-9.84e-05
+8(b),y: Acceptance Score,16,5893,1.7539,1.7541410947195164,-2.41e-04
+8(b),y: Acceptance Score,17,5893,1.9575,1.9576077484542138,-1.08e-04
+8(b),y: Acceptance Score,18,5893,5.0781,5.078259248263515,-1.59e-04
+8(b),y: Acceptance Score,19,5893,6.0842,6.084380884762664,-1.81e-04
+8(b),y: Acceptance Score,20,5893,3.5389,3.5387947081892657,1.05e-04
+8(b),y: Acceptance Score,21,5893,14.2627,14.262552094860542,1.48e-04
+8(b),y: Acceptance Score,22,5893,8.76,8.760220305812119,-2.20e-04
+8(b),y: Acceptance Score,23,5893,4.0458,4.045594325910628,2.06e-04
+8(b),y: Acceptance Score,24,5893,2.6397,2.639633710305265,6.63e-05
+8(b),y: Acceptance Score,25,5893,6.5827,6.5827098413440375,-9.84e-06
+8(b),y: Acceptance Score,26,5893,5.329,5.329205559518544,-2.06e-04
+8(b),y: Acceptance Score,27,5893,6.0106,6.0108291270974785,-2.29e-04
+8(b),y: Acceptance Score,28,5893,9.4807,9.480548712241026,1.51e-04
+8(b),y: Acceptance Score,29,5893,3.6016,3.601765257077358,-1.65e-04
+8(b),y: Acceptance Score,30,5893,2.8951,2.89515331177142,-5.33e-05
+8(b),y: Acceptance Score,31,5893,0.8259,0.8259098715859068,-9.87e-06
+8(b),y: Acceptance Score,32,5893,5.745,5.745113344730762,-1.13e-04
+8(b),y: Acceptance Score,33,5893,11.329,11.329200777234814,-2.01e-04
+8(b),y: Acceptance Score,34,5893,4.6077,4.607521843837771,1.78e-04
+8(b),y: Acceptance Score,35,5893,10.1997,10.199670865200588,2.91e-05
+8(b),y: Acceptance Score,36,5893,0.9527,0.9528669039416853,-1.67e-04
+8(b),y: Acceptance Score,37,5893,10.0413,10.041108566021173,1.91e-04
+8(b),y: Acceptance Score,38,5893,5.1376,5.137569542336185,3.05e-05
+8(b),y: Acceptance Score,39,5893,3.6963,3.696554042441457,-2.54e-04
+8(b),y: Acceptance Score,40,5893,6.8784,6.8784811232494,-8.11e-05
+8(b),y: Acceptance Score,41,5893,7.9843,7.984529687833339,-2.30e-04
+8(b),y: Acceptance Score,42,5893,1.7175,1.7176982868146942,-1.98e-04
+8(b),y: Acceptance Score,43,5893,5.5728,5.572807126744422,-7.13e-06
+8(b),y: Acceptance Score,44,5893,-0.3088,-0.3089564807985843,1.56e-04
+8(b),y: Acceptance Score,45,5893,-1.3833,-1.3834585389093097,1.59e-04
+8(b),y: Acceptance Score,46,5893,9.2413,9.241452455723334,-1.52e-04
+8(b),y: Acceptance Score,47,5893,6.8349,6.834774737681636,1.25e-04
+8(b),y: Acceptance Score,48,5893,-0.9833,-0.9834456141703576,1.46e-04
+8(b),y: Acceptance Score,49,5893,7.3859,7.38607482458328,-1.75e-04
+8(b),y: Acceptance Score,50,5893,7.3687,7.368369686548773,3.30e-04
+8(b),y: Acceptance Score,51,5893,3.1661,3.1660986349549805,1.37e-06
+8(b),y: Acceptance Score,52,5893,1.5856,1.5857629076067672,-1.63e-04
+8(b),y: Acceptance Score,53,5893,0.5475,0.5474391039043764,6.09e-05
+8(b),y: Acceptance Score,54,5893,2.1187,2.118717739185433,-1.77e-05
+8(b),y: Acceptance Score,55,5893,1.0147,1.014748448995101,-4.84e-05
+8(b),y: Acceptance Score,56,5893,5.3235,5.323518080963444,-1.81e-05
+8(b),y: Acceptance Score,57,5893,4.3447,4.3445085331183115,1.91e-04
+8(b),y: Acceptance Score,58,5893,7.8519,7.851986783718525,-8.68e-05
+8(b),y: Acceptance Score,59,5893,4.1533,4.153519353657684,-2.19e-04
+8(b),y: Acceptance Score,60,5893,1.8531,1.8531509622578626,-5.10e-05
+8(b),y: Acceptance Score,61,5893,6.3767,6.376435079519062,2.65e-04
+8(b),y: Acceptance Score,62,5893,7.3872,7.386975166015671,2.25e-04
+8(b),y: Acceptance Score,63,5893,5.0909,5.090783287967981,1.17e-04
+8(b),y: Acceptance Score,64,5893,8.697,8.696960667357818,3.93e-05
+8(b),y: Acceptance Score,65,5893,0.9379,0.9378041840826895,9.58e-05
+8(b),y: Acceptance Score,66,5893,7.2067,7.206873885840494,-1.74e-04
+8(b),y: Acceptance Score,67,5893,3.7879,3.787696551675272,2.03e-04
+8(b),y: Acceptance Score,68,5893,-1.176,-1.1760951070838876,9.51e-05
+8(b),y: Acceptance Score,69,5893,3.144,3.1438859516420985,1.14e-04
+8(b),y: Acceptance Score,70,5893,7.5837,7.583876864850818,-1.77e-04
+8(b),y: Acceptance Score,71,5893,7.609,7.6089645335831175,3.55e-05
+8(b),y: Acceptance Score,72,5893,9.0845,9.084454847632125,4.52e-05
+8(b),y: Acceptance Score,73,5893,2.8375,2.8375211435184835,-2.11e-05
+8(b),y: Acceptance Score,74,5893,5.3277,5.327482545716411,2.17e-04
+8(b),y: Acceptance Score,75,5893,0.209,0.20888932250997216,1.11e-04
+8(b),y: Acceptance Score,76,5893,7.0493,7.049463129873755,-1.63e-04
+8(b),y: Acceptance Score,77,5893,-0.0253,-0.025300680154067223,6.80e-07
+8(b),y: Acceptance Score,78,5893,6.9485,6.948468982263917,3.10e-05
+8(b),y: Acceptance Score,79,5893,8.9738,8.97352003742775,2.80e-04
+8(b),y: Acceptance Score,80,5893,7.6298,7.629523214780079,2.77e-04
+8(b),y: Acceptance Score,81,5893,6.9283,6.928254574993233,4.54e-05
+8(b),y: Acceptance Score,82,5893,3.3325,3.3324567156999945,4.33e-05
+8(b),y: Acceptance Score,83,5893,3.8064,3.8065142074131475,-1.14e-04
+8(b),y: Acceptance Score,84,5893,5.3283,5.328325773161125,-2.58e-05
+8(b),y: Acceptance Score,85,5893,3.233,3.232919810626736,8.02e-05
+8(b),y: Acceptance Score,86,5893,8.1431,8.143045931802792,5.41e-05
+8(b),y: Acceptance Score,87,5893,2.4199,2.4198098459249264,9.02e-05
+8(b),y: Acceptance Score,88,5893,7.4141,7.413821065691023,2.79e-04
+8(b),y: Acceptance Score,89,5893,5.6163,5.616369130827222,-6.91e-05
+8(b),y: Acceptance Score,90,5893,1.5299,1.5299254474956534,-2.54e-05
+8(b),y: Acceptance Score,91,5893,1.6503,1.650139602673486,1.60e-04
+8(b),y: Acceptance Score,92,5893,2.8893,2.8892697784600454,3.02e-05
+8(b),y: Acceptance Score,93,5893,9.025,9.024809461327552,1.91e-04
+8(b),y: Acceptance Score,94,5893,8.4663,8.465989424202068,3.11e-04
+8(b),y: Acceptance Score,95,5893,7.8608,7.860652653927026,1.47e-04
+8(b),y: Acceptance Score,96,5893,1.7891,1.7893809443376978,-2.81e-04
+8(b),y: Acceptance Score,97,5893,5.7501,5.750282529086615,-1.83e-04
+8(b),y: Acceptance Score,98,5893,5.8714,5.871365647702998,3.44e-05
+8(b),y: Acceptance Score,99,5893,-0.1155,-0.11531579531096692,-1.84e-04
+8(b),y: Acceptance Score,100,5893,3.8109,3.810946101229868,-4.61e-05
+4,High: whisker_low,1,5500,3.396,3.396111228697017,-1.11e-04
+4,High: q1,1,5500,4.2412,4.241352874790779,-1.53e-04
+4,High: median,1,5500,4.8061,4.806257631559757,-1.58e-04
+4,High: q3,1,5500,5.2264,5.226524455388796,-1.24e-04
+4,High: whisker_high,1,5500,6.3283,6.328554678828871,-2.55e-04
+4,Medium: whisker_low,1,5530,0.9571,0.9570445839102599,5.54e-05
+4,Medium: q1,1,5530,2.1848,2.1849310571328493,-1.31e-04
+4,Medium: median,1,5530,2.8343,2.834352533365088,-5.25e-05
+4,Medium: q3,1,5530,3.5129,3.5129737362105313,-7.37e-05
+4,Medium: whisker_high,1,5530,4.5427,4.542860650098147,-1.61e-04
+4,Medium: outlier,1,5530,-0.5502,-0.5501683039024976,-3.17e-05
+4,Medium: outlier,2,5530,5.7511,5.751340276566726,-2.40e-04
+4,Low: whisker_low,1,5561,-0.9137,-0.913677877109947,-2.21e-05
+4,Low: q1,1,5561,0.6769,0.6768536666013583,4.63e-05
+4,Low: median,1,5561,1.5297,1.5296940385170228,5.96e-06
+4,Low: q3,1,5561,2.0669,2.0668230767247335,7.69e-05
+4,Low: whisker_high,1,5561,2.7263,2.726379838041758,-7.98e-05
+5(a),bar: Positive,1,,64.0,64.0,0
+5(a),bar: Negative,2,,23.0,23.0,0
+5(a),bar: Neutral,3,,13.0,13.0,0
+5(b),"bin 1 [0.5, 0.625)",1,5400,13.0,13.0,0
+5(b),"bin 2 [0.625, 0.75)",2,5400,18.0,18.0,0
+5(b),"bin 3 [0.75, 0.875)",3,5400,15.0,15.0,0
+5(b),"bin 4 [0.875, 1.0)",4,5400,18.0,18.0,0
+5(c),"bin 1 [0.0, 0.125)",1,5464,10.0,10.0,0
+5(c),"bin 2 [0.125, 0.25)",2,5464,4.0,4.0,0
+5(c),"bin 3 [0.25, 0.375)",3,5464,3.0,3.0,0
+5(c),"bin 4 [0.375, 0.5)",4,5464,6.0,6.0,0
+5(d),"bin 1 [0.4, 0.45)",1,5487,4.0,4.0,0
+5(d),"bin 2 [0.45, 0.5)",2,5487,4.0,4.0,0
+5(d),"bin 3 [0.5, 0.55)",3,5487,4.0,4.0,0
+5(d),"bin 4 [0.55, 0.6)",4,5487,1.0,1.0,0
