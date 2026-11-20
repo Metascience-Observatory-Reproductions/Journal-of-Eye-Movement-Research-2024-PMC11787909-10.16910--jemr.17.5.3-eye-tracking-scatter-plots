@@ -101,6 +101,26 @@ Fig. 4, box-plot statistics (30 values per group):
 <tr><td>Low</td><td>0.677</td><td>0.677</td><td>1.530</td><td>1.530</td><td>2.067</td><td>2.067</td><td>-0.914</td><td>-0.914</td><td>2.726</td><td>2.726</td></tr>
 </table>
 
+## Figure overlays
+
+Red ring: a plotted point the generator reproduces (a dot, a box-plot statistic or an outlier). Black `+`: the generated value, at the point's own position on the other axis (`python make_overlays.py`). Fig. 5 is a raster image and has no overlay.
+
+![Figure 4: 17 of 17 box-plot values reproduced](overlays/figure_4_overlay.png)
+
+Figure 4 of Yu et al. 2024 (CC BY 4.0), with markers added.
+
+![Figure 8(b): 100 of 100 points reproduced](overlays/figure_8b_overlay.png)
+
+Figure 8(b) of Yu et al. 2024 (CC BY 4.0), with markers added.
+
+![Figure 9: 290 of 290 points reproduced](overlays/figure_9_overlay.png)
+
+Figure 9 of Yu et al. 2024 (CC BY 4.0), with markers added.
+
+![Figure 9(a), close-up: 25 of 25 points reproduced](overlays/figure_9_zoom_9a.png)
+
+Close-up of Figure 9(a) of Yu et al. 2024 (CC BY 4.0), with markers added.
+
 ## Supporting observations (`python checks.py`)
 
 1. **Unique position.** Over every start 0-19,999, Fig. 9(a)'s x matches 100 of 100 values only at draw 1265 (next best 1), Fig. 8(b)'s only at 5793 (next best 2), Fig. 9(b)'s only at 1365 (next best 12).
@@ -188,6 +208,7 @@ cover the rest of the reproduction.
 | `replay.py` | regenerates every value with NumPy and compares it; exits non-zero on any mismatch |
 | `replay.m`, `randn_at.m`, `zig_randn_from_state.m`, `mt19937_seed5489_state.txt` | the same recipe in MATLAB/Octave |
 | `checks.py` | consistency checks that need no generator beyond the stream |
+| `make_overlays.py`, `overlays/` | draws the reproduced points and generated values on Figs 4, 8(b) and 9 of the article PDF (needs PyMuPDF, matplotlib; run `replay.py` first) |
 | `compare.csv` | published, generated (exact) and difference, written by `replay.py` |
 | `sources/` | the article PDF; not committed |
 | `rngdetect_replay_kit/` | the `rngdetect` replay kit: `published_values.csv` (each matched value with its sheet and cell), `replay.py`, `replay.m` (MATLAB/Octave), and the `compare.csv` they write |
@@ -197,6 +218,7 @@ cover the rest of the reproduction.
     pip install -r requirements.txt
     python replay.py
     python checks.py
+    python make_overlays.py
     octave --no-gui --quiet replay.m
     cd rngdetect_replay_kit && python replay.py && octave --no-gui --quiet replay.m
 
